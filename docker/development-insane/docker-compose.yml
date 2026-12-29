@@ -50,7 +50,7 @@
 services:
   openemr-8-4:
     restart: always
-    image: openemr/openemr:flex-3.25-php-8.4@sha256:b6e34c5393f0bc881b63b6f2517a2801635f54b3526ee1cbd609de0048421f6a
+    image: openemr/openemr:flex-3.25-php-8.4@sha256:f3f6f46cb4454ddfbe40b1569696c373b1524077b55da36e73c0dd1f5a70f210
     ports:
     - 8086:80
     - 9086:443
@@ -84,7 +84,7 @@ services:
       timeout: 5s
   openemr-8-5:
     restart: always
-    image: openemr/openemr:flex-3.25-php-8.5@sha256:e3870ad1e139f2533588378e36a169867de135d2793714300e9b84b9b4b280bd
+    image: openemr/openemr:flex-3.25-php-8.5@sha256:b57d3e8814ee8c4f3255bca48b0a111837c5e706c39bf1183f9f9a9b4b6da990
     ports:
     - 8087:80
     - 9087:443
@@ -158,7 +158,7 @@ services:
       timeout: 5s
   openemr-edge:
     restart: always
-    image: openemr/openemr:flex-edge@sha256:1731dfd445fc9715d7fd98dfb0610693dc1c5ba94bf26c0fcea0c0328da2fb77
+    image: openemr/openemr:flex-edge@sha256:555eeb04b9e2d85e9bae2506a0f1e3ab969e7751c87b58ecf5058938d3e466da
     ports:
     - 8088:80
     - 9088:443
@@ -192,7 +192,7 @@ services:
       timeout: 5s
   openemr-8-4-redis:
     restart: always
-    image: openemr/openemr:flex-3.25-php-8.4@sha256:b6e34c5393f0bc881b63b6f2517a2801635f54b3526ee1cbd609de0048421f6a
+    image: openemr/openemr:flex-3.25-php-8.4@sha256:f3f6f46cb4454ddfbe40b1569696c373b1524077b55da36e73c0dd1f5a70f210
     ports:
     - 8096:80
     - 9096:443
@@ -227,7 +227,7 @@ services:
       timeout: 5s
   openemr-8-5-redis:
     restart: always
-    image: openemr/openemr:flex-3.25-php-8.5@sha256:e3870ad1e139f2533588378e36a169867de135d2793714300e9b84b9b4b280bd
+    image: openemr/openemr:flex-3.25-php-8.5@sha256:b57d3e8814ee8c4f3255bca48b0a111837c5e706c39bf1183f9f9a9b4b6da990
     ports:
     - 8097:80
     - 9097:443
@@ -262,7 +262,7 @@ services:
       timeout: 5s
   openemr-edge-redis:
     restart: always
-    image: openemr/openemr:flex-edge@sha256:1731dfd445fc9715d7fd98dfb0610693dc1c5ba94bf26c0fcea0c0328da2fb77
+    image: openemr/openemr:flex-edge@sha256:555eeb04b9e2d85e9bae2506a0f1e3ab969e7751c87b58ecf5058938d3e466da
     ports:
     - 8098:80
     - 9098:443
